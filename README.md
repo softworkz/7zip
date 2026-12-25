@@ -1,4 +1,10 @@
-# 7-Zip Fork
+# 7-Zip Feature Fork
+
+> [!NOTE]
+> ### Mission Statement
+> This fork of 7-Zip was created for adding the two features described below to 7-Zip and getting them merged to the original 7zip software.  
+> I have no long-term interest in maintaining a 7-Zip derivate. As soon as these two features are part of the original 7-Zip, this repository will be closed, having fulfilled its purpose.  
+> My contribution aims to support the original 7-Zip rather than any of its forks; for that reason, the code for dark-mode and Win11 styles is not published so far, but I've offered it to the 7-Zip author (once included, it can become open-source).
 
 This fork adds two things to 7zip:
 
